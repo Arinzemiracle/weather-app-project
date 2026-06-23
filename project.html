@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+    <link rel="stylesheet" href="project.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <header>
+        <p>⛅</p>
+        <p>Weather App</p>
+      </header>
+
+      <main>
+        <div class="hero-sec">
+          <section class="search">
+            <div class="search-section">
+              <input type="text" id="cityInput" placeholder="Enter city name" />
+              <button id="getWeatherBtn">Search</button>
+            </div>
+          </section>
+
+          <section class="weather-card">
+            <div id="weatherIcon">☀</div>
+            <p id="cityName">Lagos, Nigeria</p>
+            <h1 id="temperature">32°C</h1>
+            <p id="description">Sunny . Feels like 36&deg;C</p>
+          </section>
+
+          <section class="stats">
+            <div class="stat-box">
+              <p class="stat-head">Humidity</p>
+              <p class="stat-value">78%</p>
+            </div>
+
+            <div class="line"></div>
+
+            <div class="stat-box">
+              <p class="stat-head">Wind</p>
+              <p class="stat-value">14 km/h</p>
+            </div>
+
+            <div class="line"></div>
+
+            <div class="stat-box">
+              <p class="stat-head">UV Index</p>
+              <p class="stat-value">High</p>
+            </div>
+          </section>
+        </div>
+
+        <div class="main-sec">
+          <section class="forecast-section">
+            <p class="forecast-title">5-Day Forecast</p>
+
+            <div class="forecast-container">
+              <div class="forecast-tile">
+                <p>Today</p>
+                <p>🌦</p>
+                <div class="forecast-temp">
+                  <p>34°</p>
+                  <p>27°</p>
+                </div>
+              </div>
+
+              <div class="forecast-tile">
+                <p>Tuesday</p>
+                <p>🌧</p>
+                <div class="forecast-temp">
+                  <p>31°</p>
+                  <p>25°</p>
+                </div>
+              </div>
+
+              <div class="forecast-tile">
+                <p>Wednesday</p>
+                <p>❄</p>
+                <div class="forecast-temp">
+                  <p>28°</p>
+                  <p>24°</p>
+                </div>
+              </div>
+
+              <div class="forecast-tile">
+                <p>Thursday</p>
+                <p>⛈</p>
+                <div class="forecast-temp">
+                  <p>27°</p>
+                  <p>23°</p>
+                </div>
+              </div>
+
+              <div class="forecast-tile">
+                <p>Friday</p>
+                <p>🌦</p>
+                <div class="forecast-temp">
+                  <p>33°</p>
+                  <p>26°</p>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section id="errorMessage"></section>
+        </div>
+      </main>
+    </div>
+
+    <script src="project.js"></script>
+  </body>
+</html>
+
